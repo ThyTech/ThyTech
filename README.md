@@ -1,21 +1,15 @@
 <!--
   README profil GitHub: Kristianus Borrong (ThyTech)
   Taruh file ini dan folder assets/ di repo khusus profil: github.com/ThyTech/ThyTech
-  Semua gambar otomatis ikut tema GitHub pembaca (gelap / terang) lewat <picture>.
+  Tema (light / dark) otomatis berganti sesuai jam WITA lewat GitHub Actions (.github/workflows/theme-schedule.yml).
 -->
 
 <a href="https://kristianusborrong.web.app">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-    <img alt="Kristianus Borrong, Full-Stack & Mobile Developer, Thiyan Technologies" src="./assets/header-light.svg" width="100%" />
-  </picture>
+  <img alt="Kristianus Borrong, Full-Stack & Mobile Developer, Thiyan Technologies" src="./assets/header-light.svg" width="100%" />
 </a>
 
 <p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1400&color=34D399&vCenter=true&width=640&height=40&lines=Membangun+aplikasi+web+%26+mobile+berbasis+MVC;Flutter+dan+Kotlin+untuk+Android+%26+iOS;Laravel%2C+CodeIgniter%2C+Vue+dan+React;Siap+kerja+mandiri%2C+remote%2C+atau+mem-backup+tim" />
-    <img alt="Membangun aplikasi web dan mobile berbasis MVC" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1400&color=047857&vCenter=true&width=640&height=40&lines=Membangun+aplikasi+web+%26+mobile+berbasis+MVC;Flutter+dan+Kotlin+untuk+Android+%26+iOS;Laravel%2C+CodeIgniter%2C+Vue+dan+React;Siap+kerja+mandiri%2C+remote%2C+atau+mem-backup+tim" />
-  </picture>
+  <img alt="Membangun aplikasi web dan mobile berbasis MVC" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1400&color=047857&vCenter=true&width=640&height=40&lines=Membangun+aplikasi+web+%26+mobile+berbasis+MVC;Flutter+dan+Kotlin+untuk+Android+%26+iOS;Laravel%2C+CodeIgniter%2C+Vue+dan+React;Siap+kerja+mandiri%2C+remote%2C+atau+mem-backup+tim" />
 </p>
 
 <p>
@@ -52,10 +46,10 @@ Saya Kristianus Borrong, full-stack dan mobile developer di balik **Thiyan Techn
       <sub>CodeIgniter 3, PHP</sub>
     </td>
     <td width="33%" valign="top">
-      <b>MyPass Vault</b><br />
-      <sub>Mobile app, segera rilis</sub>
+      <a href="https://play.google.com/store/apps/details?id=id.thy.tech.mypassvault"><b>MyPass Vault</b></a><br />
+      <sub>Android app · <a href="https://play.google.com/store/apps/details?id=id.thy.tech.mypassvault">Google Play</a> · Des 2026</sub>
       <p>Password manager Android: brankas di saku yang hanya terbuka dengan PIN 6 digit atau sidik jari dan wajah.</p>
-      <sub>Flutter</sub>
+      <sub>Flutter, Firebase</sub>
     </td>
   </tr>
 </table>
@@ -68,19 +62,13 @@ Saya Kristianus Borrong, full-stack dan mobile developer di balik **Thiyan Techn
   <tr>
     <td valign="middle"><sub>Mobile</sub></td>
     <td>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio&theme=dark" />
-        <img alt="Flutter, Dart, Kotlin, Android Studio" src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio&theme=light" height="40" />
-      </picture>
+      <img alt="Flutter, Dart, Kotlin, Android Studio" src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio&theme=light" height="40" />
     </td>
   </tr>
   <tr>
     <td valign="middle"><sub>Backend</sub></td>
     <td>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=laravel,php,nodejs,express,python,go&theme=dark" />
-        <img alt="Laravel, PHP, Node.js, Express, Python, Go" src="https://skillicons.dev/icons?i=laravel,php,nodejs,express,python,go&theme=light" height="40" />
-      </picture>
+      <img alt="Laravel, PHP, Node.js, Express, Python, Go" src="https://skillicons.dev/icons?i=laravel,php,nodejs,express,python,go&theme=light" height="40" />
       <br />
       <img alt="CodeIgniter" src="https://img.shields.io/badge/CodeIgniter-EF4223?style=flat-square&logo=codeigniter&logoColor=white" />
     </td>
@@ -88,10 +76,7 @@ Saya Kristianus Borrong, full-stack dan mobile developer di balik **Thiyan Techn
   <tr>
     <td valign="middle"><sub>Frontend</sub></td>
     <td>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vue,nuxtjs,react,nextjs,redux,ts,js,tailwind,vite&theme=dark" />
-        <img alt="Vue, Nuxt, React, Next.js, Redux, TypeScript, JavaScript, Tailwind CSS, Vite" src="https://skillicons.dev/icons?i=vue,nuxtjs,react,nextjs,redux,ts,js,tailwind,vite&theme=light" height="40" />
-      </picture>
+      <img alt="Vue, Nuxt, React, Next.js, Redux, TypeScript, JavaScript, Tailwind CSS, Vite" src="https://skillicons.dev/icons?i=vue,nuxtjs,react,nextjs,redux,ts,js,tailwind,vite&theme=light" height="40" />
       <br />
       <img alt="GSAP" src="https://img.shields.io/badge/GSAP-0AE448?style=flat-square&logo=greensock&logoColor=black" />
     </td>
@@ -99,42 +84,27 @@ Saya Kristianus Borrong, full-stack dan mobile developer di balik **Thiyan Techn
   <tr>
     <td valign="middle"><sub>Data &amp; cloud</sub></td>
     <td>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mysql,redis,firebase,supabase&theme=dark" />
-        <img alt="PostgreSQL, MySQL, Redis, Firebase, Supabase" src="https://skillicons.dev/icons?i=postgres,mysql,redis,firebase,supabase&theme=light" height="40" />
-      </picture>
+      <img alt="PostgreSQL, MySQL, Redis, Firebase, Supabase" src="https://skillicons.dev/icons?i=postgres,mysql,redis,firebase,supabase&theme=light" height="40" />
     </td>
   </tr>
   <tr>
     <td valign="middle"><sub>DevOps &amp; tools</sub></td>
     <td>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,linux,nginx,git,github,githubactions,figma,vscode&theme=dark" />
-        <img alt="Docker, Linux, Nginx, Git, GitHub, GitHub Actions, Figma, VS Code" src="https://skillicons.dev/icons?i=docker,linux,nginx,git,github,githubactions,figma,vscode&theme=light" height="40" />
-      </picture>
+      <img alt="Docker, Linux, Nginx, Git, GitHub, GitHub Actions, Figma, VS Code" src="https://skillicons.dev/icons?i=docker,linux,nginx,git,github,githubactions,figma,vscode&theme=light" height="40" />
     </td>
   </tr>
 </table>
 
 ## Aktivitas GitHub
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ThyTech&show_icons=true&hide_rank=true&border_radius=10&bg_color=0D1117&title_color=34D399&text_color=C9D1D9&icon_color=34D399&border_color=30363D" />
-  <img alt="Statistik GitHub ThyTech" height="165" src="https://github-readme-stats.vercel.app/api?username=ThyTech&show_icons=true&hide_rank=true&border_radius=10&bg_color=FFFFFF&title_color=047857&text_color=0F1424&icon_color=047857&border_color=DDE2EC" />
-</picture>
+<img alt="Statistik GitHub ThyTech" height="165" src="https://github-readme-stats.vercel.app/api?username=ThyTech&show_icons=true&hide_rank=true&border_radius=10&bg_color=FFFFFF&title_color=047857&text_color=0F1424&icon_color=047857&border_color=DDE2EC" />
 <!--
   Kartu "Most Used Languages" sengaja dimatikan: kartu ini hanya membaca repo PUBLIK,
   dan saat ini hasilnya "No languages data". Hapus tanda komentar ini setelah ada repo publik.
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ThyTech&layout=compact&langs_count=8&border_radius=10&bg_color=0D1117&title_color=34D399&text_color=C9D1D9&border_color=30363D" />
-  <img alt="Bahasa yang paling sering dipakai" height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ThyTech&layout=compact&langs_count=8&border_radius=10&bg_color=FFFFFF&title_color=047857&text_color=0F1424&border_color=DDE2EC" />
-</picture>
+<img alt="Bahasa yang paling sering dipakai" height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ThyTech&layout=compact&langs_count=8&border_radius=10&bg_color=FFFFFF&title_color=047857&text_color=0F1424&border_color=DDE2EC" />
 -->
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ThyTech&background=0D1117&border=30363D&stroke=30363D&ring=34D399&fire=34D399&currStreakNum=EEF2F8&sideNums=EEF2F8&currStreakLabel=34D399&sideLabels=8B949E&dates=8B949E&border_radius=10" />
-  <img alt="GitHub streak ThyTech" src="https://streak-stats.demolab.com?user=ThyTech&background=FFFFFF&border=DDE2EC&stroke=DDE2EC&ring=047857&fire=047857&currStreakNum=0F1424&sideNums=0F1424&currStreakLabel=047857&sideLabels=545C72&dates=545C72&border_radius=10" />
-</picture>
+<img alt="GitHub streak ThyTech" src="https://streak-stats.demolab.com?user=ThyTech&background=FFFFFF&border=DDE2EC&stroke=DDE2EC&ring=047857&fire=047857&currStreakNum=0F1424&sideNums=0F1424&currStreakLabel=047857&sideLabels=545C72&dates=545C72&border_radius=10" />
 
 ---
 
